@@ -1,0 +1,121 @@
+{
+  "faqs": [
+    {
+      "id": "check_in",
+      "category": "policies",
+      "keywords": ["check-in", "check in", "checkin", "arrive", "arrival", "llegada", "entrada", "registrarme"],
+      "question": {
+        "en": "What time is check-in?",
+        "es": "¿A qué hora es el check-in?"
+      },
+      "answer": {
+        "en": "Check-in time is 3:00 PM. Early check-in may be available upon request, subject to availability.",
+        "es": "El check-in es a las 3:00 PM. El check-in anticipado puede estar disponible bajo solicitud, según disponibilidad."
+      }
+    },
+    {
+      "id": "check_out",
+      "category": "policies",
+      "keywords": ["check-out", "check out", "checkout", "leave", "leaving", "salida", "salir"],
+      "question": {
+        "en": "What time is check-out?",
+        "es": "¿A qué hora es el check-out?"
+      },
+      "answer": {
+        "en": "Check-out time is 12:00 PM (noon). Late check-out may be available upon request, subject to availability.",
+        "es": "El check-out es a las 12:00 PM (mediodía). El check-out tardío puede estar disponible bajo solicitud, según disponibilidad."
+      }
+    },
+    {
+      "id": "breakfast_hours",
+      "category": "restaurant",
+      "keywords": ["breakfast", "desayuno", "morning meal"],
+      "question": {
+        "en": "What time is breakfast served?",
+        "es": "¿A qué hora se sirve el desayuno?"
+      },
+      "answer": {
+        "en": "Breakfast is served daily from 7:00 AM to 10:30 AM in the main restaurant.",
+        "es": "El desayuno se sirve todos los días de 7:00 AM a 10:30 AM en el restaurante principal."
+      }
+    },
+    {
+      "id": "restaurant_hours",
+      "category": "restaurant",
+      "keywords": ["restaurant", "restaurante", "dinner", "lunch", "cena", "almuerzo", "comida"],
+      "question": {
+        "en": "What are the restaurant hours?",
+        "es": "¿Cuál es el horario del restaurante?"
+      },
+      "answer": {
+        "en": "Our main restaurant is open for lunch from 12:00 PM to 3:00 PM and dinner from 6:00 PM to 10:00 PM.",
+        "es": "Nuestro restaurante principal abre para almuerzo de 12:00 PM a 3:00 PM y para cena de 6:00 PM a 10:00 PM."
+      }
+    },
+    {
+      "id": "pool_hours",
+      "category": "amenities",
+      "keywords": ["pool", "piscina", "swim", "swimming", "nadar"],
+      "question": {
+        "en": "What are the pool hours?",
+        "es": "¿Cuál es el horario de la piscina?"
+      },
+      "answer": {
+        "en": "The pool is open daily from 8:00 AM to 8:00 PM.",
+        "es": "La piscina está abierta todos los días de 8:00 AM a 8:00 PM."
+      }
+    },
+    {
+      "id": "wifi",
+      "category": "amenities",
+      "keywords": ["wifi", "wi-fi", "internet", "password", "contraseña", "clave"],
+      "question": {
+        "en": "Is there Wi-Fi? What's the password?",
+        "es": "¿Hay Wi-Fi? ¿Cuál es la contraseña?"
+      },
+      "answer": {
+        "en": "Free Wi-Fi is available throughout the resort. The network name is 'TreeCasa-Guest' and the password is provided at check-in.",
+        "es": "El Wi-Fi gratuito está disponible en todo el resort. El nombre de la red es 'TreeCasa-Guest' y la contraseña se entrega en el check-in."
+      }
+    },
+    {
+      "id": "parking",
+      "category": "amenities",
+      "keywords": ["parking", "park", "estacionamiento", "parqueo", "car", "auto"],
+      "question": {
+        "en": "Is parking available?",
+        "es": "¿Hay estacionamiento disponible?"
+      },
+      "answer": {
+        "en": "Yes, complimentary on-site parking is available for all registered guests.",
+        "es": "Sí, contamos con estacionamiento gratuito en el lugar para todos los huéspedes registrados."
+      }
+    },
+    {
+      "id": "pet_policy",
+      "category": "policies",
+      "keywords": ["pet", "pets", "dog", "cat", "mascota", "mascotas", "perro", "gato"],
+      "question": {
+        "en": "What is the pet policy?",
+        "es": "¿Cuál es la política de mascotas?"
+      },
+      "answer": {
+        "en": "We currently do not allow pets, with the exception of certified service animals.",
+        "es": "Actualmente no permitimos mascotas, con excepción de animales de servicio certificados."
+      }
+    },
+    {
+      "id": "contact_info",
+      "category": "contact",
+      "keywords": ["contact", "phone", "email", "contacto", "telefono", "teléfono", "correo"],
+      "question": {
+        "en": "How can I contact the hotel?",
+        "es": "¿Cómo puedo contactar al hotel?"
+      },
+      "answer": {
+        "en": "You can reach the front desk at +505 0000-0000 or by email at info@treecasaresort.com, available 24/7.",
+        "es": "Puedes contactar a la recepción al +505 0000-0000 o por correo a info@treecasaresort.com, disponible las 24 horas."
+      }
+    }
+  ]
+}

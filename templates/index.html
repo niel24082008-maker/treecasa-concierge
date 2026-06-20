@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block title %}TreeCasa Resort - Welcome{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <h1>Welcome to TreeCasa Resort</h1>
+    <p>Your personal AI concierge is here to help, 24/7.</p>
+    <a href="{{ url_for('chat') }}" class="btn-primary">Start Chatting</a>
+</section>
+
+<section class="features">
+    <div class="feature-card">
+        <h3>Instant Answers</h3>
+        <p>Ask about check-in times, amenities, dining, and more.</p>
+    </div>
+    <div class="feature-card">
+        <h3>Available 24/7</h3>
+        <p>Get help any time, day or night, in English or Spanish.</p>
+    </div>
+    <div class="feature-card">
+        <h3>Personalized</h3>
+        <p>Recommendations tailored to your stay.</p>
+    </div>
+</section>
+{% endblock %}

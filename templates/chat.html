@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block title %}TreeCasa Resort - Chat{% endblock %}
+
+{% block content %}
+<section class="chat-container">
+    <div class="chat-header">
+        <h2>TreeCasa Concierge</h2>
+        <p>Ask me anything about your stay</p>
+    </div>
+
+    <div id="chat-messages" class="chat-messages">
+        <div class="message message-bot">
+            <p>Hello! I'm your TreeCasa concierge. How can I help you today?</p>
+        </div>
+    </div>
+
+    <form id="chat-form" class="chat-input-form">
+        <input
+            type="text"
+            id="chat-input"
+            placeholder="Type your question..."
+            autocomplete="off"
+            required
+        >
+        <button type="submit" class="btn-primary">Send</button>
+    </form>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+{% endblock %}
